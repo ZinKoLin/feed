@@ -69,5 +69,6 @@ dist/       build output (gitignored) — .gitkeep သာ tracked
       `https://zinkolin.github.io/feed/index.json` (HTTP 200)
 - [ ] Scheduled cron (`*/30 * * * *`) ပထမဆုံး run ဖြစ်လာတာကို စောင့် verify
 - [ ] `data/sources/` ကိုယ်ပိုင် curated playlist စုခြင်း
-- [ ] Desktop/TV မှာ own-feed primary ပြောင်းခြင်းနဲ့ verify
+- [x] Desktop/TV မှာ own-feed primary ပြောင်း + verify
+      (Desktop: cargo test 20/20 · TV: phone logcat `iptv added=11520`)
 - [ ] Phase 2: public sports fixture API (TheSportsDB စသည်) ချိတ်ခြင်း

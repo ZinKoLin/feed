@@ -1,5 +1,17 @@
 # Project change log
 
+## 2026-12-15 — Phase 1.5: apps consume own feed as primary
+
+- Desktop (`ZinKoLin/m3u` commit `68a1862`): IPTV + Sports/Movies/Music/
+  News/Myanmar/Discovery fetch `https://zinkolin.github.io/feed/<feed>.json`
+  first (`parse_own_feed`), existing m3u sources remain the fallback.
+  Verified by `cargo test` 20/20 (new `parses_own_feed_json_shape`).
+- Android TV 0.1.34 (same commit): `appendOwnFeed` JSON loader ahead of the
+  m3u path for built-in feeds; custom URLs untouched. Verified on phone:
+  IPTV Playlist 11520 channels, logcat `OwnFeed: iptv added=11520`.
+- Remaining: first scheduled cron run observation; desktop GUI screenshot
+  pass; release tagging when requested.
+
 ## 2026-12-15 — Option A started: GitHub repo + Pages live
 
 - Created public repo `ZinKoLin/feed` from this project and pushed `main`

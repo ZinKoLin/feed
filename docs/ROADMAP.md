@@ -13,9 +13,14 @@
 
 ## Phase 1.5 — App integration
 
-- [ ] Desktop: own URL primary + upstream mirror fallback, verify screenshots
-- [ ] Android TV: plain-JSON parser (Sk/Ak47 envelope အစား), verify emulator
-- [ ] Contact/version bump + release notes တွင် own-feed အကြောင်း ဖော်ပြ
+- [x] Desktop: own URL primary + m3u fallback (`OWN_FEED_BASE`,
+      `parse_own_feed`/`fetch_own_feed` in `desktop/src/main.rs`;
+      `cargo test` 20/20 incl. `parses_own_feed_json_shape` — GUI
+      screenshot verify ကျန်သေးသည်)
+- [x] Android TV: plain-JSON loader (`appendOwnFeed`) before m3u fallback;
+      verified on phone `f900a06b` (logcat `OwnFeed: iptv added=11520`,
+      IPTV Playlist shows 11520 channels). TV 0.1.34 (35) APK on Desktop.
+- [ ] Release tag/note တွင် own-feed အကြောင်း ဖော်ပြ (release လုပ်ချိန်မှ)
 
 ## Phase 2 — Fixture backend (Option B)
 
