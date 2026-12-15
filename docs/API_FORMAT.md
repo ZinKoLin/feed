@@ -1,5 +1,8 @@
 # Output format — SK Live FeedResult
 
+Published base URL: `https://zinkolin.github.io/feed/`
+(`app/config.py:FEED_BASE_URL`) — e.g. `.../feed/iptv.json`, `.../feed/index.json`.
+
 `dist/<feed>.json` ဖိုင်တိုင်းက Desktop `FeedResult` struct
 (`footballive/desktop/src/main.rs:140-144`) နဲ့ တူညီတဲ့ shape ရှိနေရမယ်:
 

@@ -7,8 +7,9 @@
 - [x] `dist/*.json` publisher + fail-soft + index metadata
 - [x] Offline tests (`tests/`, `tools/smoke_test.py`)
 - [ ] `data/sources/` ကိုယ်ပိုင် curated playlist စုခြင်း (user လုပ်)
-- [ ] GitHub repo ထုတ် (`ZinKoLin/feed` အစပြုအမည်) + Pages deploy
-- [ ] Cron publish အလုပ်လုပ်ကြောင်း စစ်ဆေးခြင်း
+- [x] GitHub repo ထုတ် (`ZinKoLin/feed`, public) + Pages deploy
+      (base: `https://zinkolin.github.io/feed/`, manual run `49476751323` ✓)
+- [ ] Cron publish (`*/30`) scheduled run ပထမဆုံးကို စောင့် verify
 
 ## Phase 1.5 — App integration
 

@@ -64,7 +64,10 @@ dist/       build output (gitignored) — .gitkeep သာ tracked
 
 - [x] Folder + MVP collector/publisher (iptv-org + Sahara, stdlib only)
 - [x] Offline unit tests + smoke test
+- [x] GitHub repo `ZinKoLin/feed` (public) + Pages deploy —
+      manual dispatch run `49476751323` အောင်မြင်၊ live စစ်:
+      `https://zinkolin.github.io/feed/index.json` (HTTP 200)
+- [ ] Scheduled cron (`*/30 * * * *`) ပထမဆုံး run ဖြစ်လာတာကို စောင့် verify
 - [ ] `data/sources/` ကိုယ်ပိုင် curated playlist စုခြင်း
-- [ ] GitHub repo ထုတ် + Pages deploy (cron publish)
 - [ ] Desktop/TV မှာ own-feed primary ပြောင်းခြင်းနဲ့ verify
 - [ ] Phase 2: public sports fixture API (TheSportsDB စသည်) ချိတ်ခြင်း

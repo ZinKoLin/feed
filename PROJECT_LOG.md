@@ -1,5 +1,20 @@
 # Project change log
 
+## 2026-12-15 — Option A started: GitHub repo + Pages live
+
+- Created public repo `ZinKoLin/feed` from this project and pushed `main`
+  (renamed from the local default `master`). Enabled GitHub Pages with
+  build_type=workflow (`https://zinkolin.github.io/feed/`).
+- Manual workflow_dispatch run `49476751323` succeeded in ~14s; verified
+  live: `index.json` + all 6 feed files HTTP 200, `generated_at` fresh,
+  errors empty (iptv 11538, sports 531, movies 756, music 784, news 1080,
+  myanmar 26). FeedResult shape spot-checked (`channels`/`countries`, all
+  Desktop Channel fields present).
+- Added `FEED_BASE_URL` constant in `app/config.py` for app integration.
+- Scheduled cron (`*/30 * * * *`) is configured; first scheduled run still
+  to be observed before claiming cron verified. App-side integration
+  (Phase 1.5) is next.
+
 ## 2026-12-15 — Separate project scaffolded (own API)
 
 - Created `C:\Projects\sklive-own-api` as a standalone project, split from

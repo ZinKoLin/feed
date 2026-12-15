@@ -13,6 +13,10 @@ from pathlib import Path
 
 USER_AGENT = "SKLiveOwnFeed/0.1 (+https://github.com/ZinKoLin)"
 
+# Public base URL of the published feed (GitHub Pages, workflow deploy).
+# Apps should fetch "<base><feed>.json" / "<base>index.json" from here.
+FEED_BASE_URL = "https://zinkolin.github.io/feed/"
+
 IPTV_INDEX_URL = "https://iptv-org.github.io/iptv/index.m3u"
 IPTV_CATEGORIES = {
     "sports": "https://iptv-org.github.io/iptv/categories/sports.m3u",
