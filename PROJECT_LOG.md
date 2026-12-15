@@ -1,0 +1,19 @@
+# Project change log
+
+## 2026-12-15 — Separate project scaffolded (own API)
+
+- Created `C:\Projects\sklive-own-api` as a standalone project, split from
+  `C:\Projects\footballive` (SK Live Desktop/TV). Goal: own feed backend so
+  the apps no longer depend solely on RB/AK47/SK Tech/Hub upstream APIs.
+- MVP skeleton (stdlib-only Python): `app/collectors.py` fetches public
+  iptv-org index/categories + Sahara Myanmar + local `data/sources/*.m3u`;
+  `app/m3u.py` parses; `app/normalize.py` emits the Desktop `Channel` /
+  `FeedResult {channels, countries}` shape exactly (see `docs/API_FORMAT.md`);
+  `app/publisher.py` writes `dist/<feed>.json` + `index.json`, fail-soft.
+- Local server stub `app/server.py` (stdlib http.server over `dist/`).
+- GitHub Actions workflow skeleton (`.github/workflows/build-feed.yml`):
+  30-min cron build -> Pages. Not yet deployed (repo not created yet).
+- Decision recorded in the feasibility check: RB-style server-side signed
+  URLs / ClearKey cannot be reproduced without broadcast rights; this
+  project covers public/own playlists now, fixtures (Phase 2) later.
+  See `docs/SOURCES.md`, `docs/ROADMAP.md`.

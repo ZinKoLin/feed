@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+dist/*
+!dist/.gitkeep
+# Own curated playlists may contain private URLs — keep local by default.
+# Remove this rule only for lists intended to be published publicly.
+data/sources/**/*.m3u
+data/sources/**/*.m3u8

@@ -1,0 +1,2 @@
+# No third-party dependencies for the MVP (Python 3.10+ stdlib only).
+# Phase 2+ may add a sports fixtures client here.

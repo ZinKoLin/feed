@@ -1,0 +1,4 @@
+{
+  "_comment": "Phase 2 skeleton: keyword -> channel name mapping for fixture-to-stream linking. Empty until a legal/public sports fixture source is chosen. Example entry: {\"keyword\": \" premier league \", \"channels\": [\"Sky Sports Premier League\"]}",
+  "league_keywords": {}
+}
