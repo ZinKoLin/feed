@@ -1,5 +1,17 @@
 # Project change log
 
+## 2026-12-15 — Cron observation + app releases shipped
+
+- Scheduled runs did not appear at the 06:30 or 07:00 UTC boundaries
+  (checked through 07:02Z); manual dispatch run `49484251831` succeeded
+  and regenerated the live feed (`generated_at` 07:01:35Z, errors empty).
+  Scheduling remains configured but unconfirmed — same symptom previously
+  seen with the lite mirror sync schedule.
+- Apps shipped `ZinKoLin/feed`-primary builds: Desktop 0.3.18 and TV 0.1.34
+  GitHub releases published (m3u commits `68a1862`, `f5b5986`, docs
+  `3a19638`); desktop GUI verified (IPTV Playlist 11,538 channels,
+  `OWN FEED` row metadata).
+
 ## 2026-12-15 — Phase 1.5: apps consume own feed as primary
 
 - Desktop (`ZinKoLin/m3u` commit `68a1862`): IPTV + Sports/Movies/Music/

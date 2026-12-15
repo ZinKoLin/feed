@@ -67,7 +67,9 @@ dist/       build output (gitignored) — .gitkeep သာ tracked
 - [x] GitHub repo `ZinKoLin/feed` (public) + Pages deploy —
       manual dispatch run `49476751323` အောင်မြင်၊ live စစ်:
       `https://zinkolin.github.io/feed/index.json` (HTTP 200)
-- [ ] Scheduled cron (`*/30 * * * *`) ပထမဆုံး run ဖြစ်လာတာကို စောင့် verify
+- [ ] Scheduled cron (`*/30 * * * *`): 06:30 / 07:00 UTC boundaries နှစ်ခုစလုံး
+      observation window ထဲ မပေါ်သေးဘူး — manual dispatch (`49484251831`)
+      နဲ့ live feed refresh အလုပ်လုပ်ကြောင်း verify ပြီးသား
 - [ ] `data/sources/` ကိုယ်ပိုင် curated playlist စုခြင်း
 - [x] Desktop/TV မှာ own-feed primary ပြောင်း + verify
       (Desktop: cargo test 20/20 · TV: phone logcat `iptv added=11520`)

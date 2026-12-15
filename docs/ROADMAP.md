@@ -9,7 +9,10 @@
 - [ ] `data/sources/` ကိုယ်ပိုင် curated playlist စုခြင်း (user လုပ်)
 - [x] GitHub repo ထုတ် (`ZinKoLin/feed`, public) + Pages deploy
       (base: `https://zinkolin.github.io/feed/`, manual run `49476751323` ✓)
-- [ ] Cron publish (`*/30`) scheduled run ပထမဆုံးကို စောင့် verify
+- [ ] Cron publish (`*/30`): scheduled runs at the 06:30 and 07:00 UTC
+      boundaries were not observed within the check windows (07:02Z);
+      manual `workflow_dispatch` verified twice (latest run `49484251831`,
+      live index regenerated 07:01:35Z). Keep watching future boundaries.
 
 ## Phase 1.5 — App integration
 
